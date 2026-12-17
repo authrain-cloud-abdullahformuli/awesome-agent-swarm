@@ -1,0 +1,23 @@
+name: Check Links
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Check repository links
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LINK_ISSUES_OUT: ${{ runner.temp }}/link-issues.json
+        run: node scripts/check-links.js

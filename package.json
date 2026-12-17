@@ -1,0 +1,17 @@
+{
+  "name": "awesome-agent-swarm",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Curated index and automated catalog tooling for multi-agent swarm systems, orchestration frameworks, protocols, and research.",
+  "author": "Abdullah Formuli <authrainmedia@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/authrain-cloud-abdullahformuli/awesome-agent-swarm.git"
+  },
+  "scripts": {
+    "generate": "node scripts/generate-readme.js",
+    "validate": "node scripts/validate.js",
+    "test": "node scripts/validate.js && node scripts/test-fail-closed.js && node --test tests/*.mjs"
+  }
+}

@@ -1,0 +1,968 @@
+[
+  {
+    "name": "Dify",
+    "repo": "langgenius/dify",
+    "description": "Production-ready platform for agentic workflow development. Visual workflow builder with multi-agent orchestration, RAG pipeline, and model management.",
+    "category": "orchestration",
+    "maintainer": "langgenius",
+    "tags": [
+      "workflow",
+      "orchestration",
+      "production-ready"
+    ],
+    "stars": 163137
+  },
+  {
+    "name": "MetaGPT",
+    "repo": "FoundationAgents/MetaGPT",
+    "description": "Virtual software company via multi-agent collaboration. SOPs encoded as prompts assign PM, architect, developer, and QA roles.",
+    "category": "role-teams",
+    "maintainer": "FoundationAgents",
+    "tags": [
+      "software-company",
+      "role-playing",
+      "sops"
+    ],
+    "stars": 71768,
+    "paper": "https://arxiv.org/abs/2308.00352"
+  },
+  {
+    "name": "DeerFlow",
+    "repo": "bytedance/deer-flow",
+    "description": "Open-source long-horizon SuperAgent harness by ByteDance. Multi-agent collaboration for research, coding, and content creation.",
+    "category": "orchestration",
+    "maintainer": "bytedance",
+    "tags": [
+      "long-horizon",
+      "multi-agent",
+      "bytedance"
+    ],
+    "stars": 86514
+  },
+  {
+    "name": "CrewAI",
+    "repo": "crewAIInc/crewAI",
+    "description": "Framework for orchestrating role-playing, autonomous AI agents. Define crews with specialized roles, goals, and backstories for collaborative tasks.",
+    "category": "role-teams",
+    "maintainer": "crewAIInc",
+    "tags": [
+      "role-playing",
+      "collaborative",
+      "crews"
+    ],
+    "stars": 61930
+  },
+  {
+    "name": "ChatDev",
+    "repo": "OpenBMB/ChatDev",
+    "description": "Virtual software company via LLM-powered multi-agent conversation chains. Agents play CEO, CTO, programmer, and tester roles.",
+    "category": "role-teams",
+    "maintainer": "OpenBMB",
+    "tags": [
+      "software-company",
+      "conversation-chains",
+      "virtual-team"
+    ],
+    "stars": 34974,
+    "paper": "https://arxiv.org/abs/2307.07924"
+  },
+  {
+    "name": "LangGraph",
+    "repo": "langchain-ai/langgraph",
+    "description": "Build resilient language agents as graphs. Low-level orchestration framework for stateful, multi-actor applications with durable execution.",
+    "category": "orchestration",
+    "maintainer": "langchain-ai",
+    "tags": [
+      "graph",
+      "stateful",
+      "durable-execution"
+    ],
+    "stars": 46376
+  },
+  {
+    "name": "AgentScope",
+    "repo": "agentscope-ai/agentscope",
+    "description": "Production-ready multi-agent framework with ReAct, memory, planning, and A2A support. Build and run agents you can see, understand and trust.",
+    "category": "frameworks",
+    "maintainer": "agentscope-ai",
+    "tags": [
+      "production-ready",
+      "a2a",
+      "trustworthy"
+    ],
+    "stars": 37604
+  },
+  {
+    "name": "Mastra",
+    "repo": "mastra-ai/mastra",
+    "description": "TypeScript framework for building AI-powered multi-agent applications. From the team behind Gatsby.",
+    "category": "frameworks",
+    "maintainer": "mastra-ai",
+    "tags": [
+      "typescript",
+      "modern",
+      "gatsby-team"
+    ],
+    "stars": 30219
+  },
+  {
+    "name": "Swarm (OpenAI)",
+    "repo": "openai/swarm",
+    "description": "Educational framework exploring lightweight multi-agent orchestration. Demonstrates handoffs and routines patterns for agent coordination.",
+    "category": "frameworks",
+    "maintainer": "OpenAI",
+    "tags": [
+      "lightweight",
+      "educational",
+      "handoffs"
+    ],
+    "stars": 22321
+  },
+  {
+    "name": "OpenAI Agents Python",
+    "repo": "openai/openai-agents-python",
+    "description": "Production-ready multi-agent framework from OpenAI. Features agent handoffs, guardrails, and tracing for swarm workflows.",
+    "category": "frameworks",
+    "maintainer": "OpenAI",
+    "tags": [
+      "python",
+      "handoffs",
+      "tracing"
+    ],
+    "stars": 31285
+  },
+  {
+    "name": "OWL",
+    "repo": "camel-ai/owl",
+    "description": "Optimized Workforce Learning framework built on CAMEL-AI. #1 on GAIA benchmark (69.09) among open-source multi-agent systems for real-world task automation.",
+    "category": "intelligence",
+    "maintainer": "camel-ai",
+    "tags": [
+      "gaia-benchmark",
+      "task-automation",
+      "workforce"
+    ],
+    "stars": 20201
+  },
+  {
+    "name": "Google ADK",
+    "repo": "google/adk-python",
+    "description": "Open-source Python toolkit by Google for building, evaluating, and deploying multi-agent systems with orchestration support.",
+    "category": "frameworks",
+    "maintainer": "google",
+    "tags": [
+      "google",
+      "python",
+      "deployment"
+    ],
+    "stars": 22680
+  },
+  {
+    "name": "CAMEL",
+    "repo": "camel-ai/camel",
+    "description": "Multi-agent framework for role-playing and communicative agent collaboration. Studies scaling laws of agents.",
+    "category": "intelligence",
+    "maintainer": "camel-ai",
+    "tags": [
+      "scaling-law",
+      "role-playing",
+      "research"
+    ],
+    "stars": 18125,
+    "paper": "https://arxiv.org/abs/2303.17760"
+  },
+  {
+    "name": "Spring AI Alibaba",
+    "repo": "alibaba/spring-ai-alibaba",
+    "description": "Enterprise-grade multi-agent framework for Java developers by Alibaba. Spring ecosystem integration with agent orchestration.",
+    "category": "frameworks",
+    "maintainer": "alibaba",
+    "tags": [
+      "java",
+      "spring",
+      "enterprise"
+    ],
+    "stars": 11259
+  },
+  {
+    "name": "Agent Squad",
+    "repo": "2FastLabs/agent-squad",
+    "description": "AWS framework for managing multiple AI agents and handling complex conversations with intelligent routing.",
+    "category": "orchestration",
+    "maintainer": "2FastLabs",
+    "tags": [
+      "aws",
+      "routing",
+      "conversations"
+    ],
+    "stars": 7811
+  },
+  {
+    "name": "MindSearch",
+    "repo": "InternLM/MindSearch",
+    "description": "Multi-agent web search engine. Decomposes search queries into sub-tasks, delegates to specialized agents, and aggregates results.",
+    "category": "task-decomposition",
+    "maintainer": "InternLM",
+    "tags": [
+      "web-search",
+      "decomposition",
+      "aggregation"
+    ],
+    "stars": 6942
+  },
+  {
+    "name": "PraisonAI",
+    "repo": "MervinPraison/PraisonAI",
+    "description": "Low-code multi-agent framework with 100+ built-in tools. Define agent swarms via YAML configuration.",
+    "category": "frameworks",
+    "maintainer": "MervinPraison",
+    "tags": [
+      "low-code",
+      "yaml-config",
+      "tools"
+    ],
+    "stars": 10505
+  },
+  {
+    "name": "Swarms",
+    "repo": "kyegomez/swarms",
+    "description": "Enterprise-grade multi-agent orchestration framework. Sequential, parallel, hierarchical, and mesh swarm topologies.",
+    "category": "frameworks",
+    "maintainer": "kyegomez",
+    "tags": [
+      "enterprise",
+      "topologies",
+      "production-ready"
+    ],
+    "stars": 7454
+  },
+  {
+    "name": "NeMo Guardrails",
+    "repo": "NVIDIA-NeMo/Guardrails",
+    "description": "NVIDIA's toolkit for adding programmable guardrails to LLM systems. Policy-based safety controls for multi-agent deployments.",
+    "category": "safety",
+    "maintainer": "NVIDIA-NeMo",
+    "tags": [
+      "guardrails",
+      "nvidia",
+      "policy-engine"
+    ],
+    "stars": 7703
+  },
+  {
+    "name": "Open Multi-Agent",
+    "repo": "open-multi-agent/open-multi-agent",
+    "description": "TypeScript multi-agent orchestration via single runTeam() call. Auto-decomposes goals into task DAGs and runs agents in parallel.",
+    "category": "task-decomposition",
+    "maintainer": "open-multi-agent",
+    "tags": [
+      "typescript",
+      "dag",
+      "parallel"
+    ],
+    "stars": 7110
+  },
+  {
+    "name": "ClawTeam",
+    "repo": "HKUDS/ClawTeam",
+    "description": "Agent Swarm Intelligence framework. Agents self-organize into collaborative teams with dynamic task allocation, inter-agent messaging, and git worktree isolation.",
+    "category": "intelligence",
+    "maintainer": "HKUDS",
+    "tags": [
+      "self-organizing",
+      "swarm-intelligence",
+      "git-worktree"
+    ],
+    "stars": 5565
+  },
+  {
+    "name": "Agency Swarm",
+    "repo": "VRSEN/agency-swarm",
+    "description": "Multi-agent orchestration framework built on OpenAI Agents SDK. Define agent teams with customizable roles and communication flows.",
+    "category": "frameworks",
+    "maintainer": "VRSEN",
+    "tags": [
+      "orchestration",
+      "agent-teams",
+      "openai-sdk"
+    ],
+    "stars": 4655
+  },
+  {
+    "name": "HiClaw",
+    "repo": "agentscope-ai/AgentTeams",
+    "description": "Collaborative Multi-Agent OS with Manager-Workers architecture. Human-in-the-loop task coordination with enterprise-grade security.",
+    "category": "role-teams",
+    "maintainer": "agentscope-ai",
+    "tags": [
+      "manager-workers",
+      "human-in-the-loop",
+      "enterprise"
+    ],
+    "stars": 6333
+  },
+  {
+    "name": "Evolver",
+    "repo": "EvoMap/evolver",
+    "description": "GEP-powered self-evolution engine with opt-in EvoMap worker-pool participation and shared Genes and Capsules for collaborative agent evolution.",
+    "category": "intelligence",
+    "maintainer": "EvoMap",
+    "tags": [
+      "collaborative",
+      "evolution",
+      "gep"
+    ],
+    "stars": 8721
+  },
+  {
+    "name": "AFlow",
+    "repo": "FoundationAgents/AFlow",
+    "description": "Automated multi-agent workflow generation via Monte Carlo tree search. Designs optimal agent topologies for given tasks.",
+    "category": "task-decomposition",
+    "maintainer": "FoundationAgents",
+    "tags": [
+      "mcts",
+      "auto-design",
+      "topology"
+    ],
+    "stars": 644,
+    "paper": "https://arxiv.org/abs/2410.10762"
+  },
+  {
+    "name": "LatentMAS",
+    "repo": "Gen-Verse/LatentMAS",
+    "description": "Latent collaboration in multi-agent systems. Agents reason and collaborate in continuous latent space instead of natural language, reducing communication overhead.",
+    "category": "intelligence",
+    "maintainer": "Gen-Verse",
+    "tags": [
+      "latent-reasoning",
+      "continuous-space",
+      "research"
+    ],
+    "stars": 1226,
+    "paper": "https://arxiv.org/abs/2511.20639"
+  },
+  {
+    "name": "Coral Anemoi",
+    "repo": "Coral-Protocol/Anemoi",
+    "description": "Semi-centralized multi-agent coordination via Agent-to-Agent Communication MCP server. Enables cross-framework agent collaboration.",
+    "category": "communication",
+    "maintainer": "Coral-Protocol",
+    "tags": [
+      "a2a",
+      "mcp",
+      "cross-framework"
+    ],
+    "stars": 368
+  },
+  {
+    "name": "GEP MCP Server",
+    "repo": "EvoMap/gep-mcp-server",
+    "description": "MCP Server for Genome Evolution Protocol. Exposes swarm evolution tools to Claude Desktop, Cursor, and any MCP client.",
+    "category": "communication",
+    "maintainer": "EvoMap",
+    "tags": [
+      "gep",
+      "mcp",
+      "evolution-tools"
+    ],
+    "stars": 6
+  },
+  {
+    "name": "TradingAgents",
+    "repo": "TauricResearch/TradingAgents",
+    "description": "Multi-agent LLM financial trading framework with fund manager, analyst, and risk advisor roles.",
+    "category": "intelligence",
+    "maintainer": "TauricResearch",
+    "tags": [
+      "agent",
+      "finance",
+      "llm"
+    ],
+    "stars": 126445
+  },
+  {
+    "name": "FastGPT",
+    "repo": "labring/FastGPT",
+    "description": "Knowledge-based platform built on LLMs with comprehensive out-of-the-box data processing and workflow orchestration.",
+    "category": "orchestration",
+    "maintainer": "labring",
+    "tags": [
+      "agent",
+      "claude",
+      "deepseek"
+    ],
+    "stars": 30210
+  },
+  {
+    "name": "haystack",
+    "repo": "deepset-ai/haystack",
+    "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications.",
+    "category": "orchestration",
+    "maintainer": "deepset-ai",
+    "tags": [
+      "agent",
+      "agents",
+      "ai"
+    ],
+    "stars": 27249
+  },
+  {
+    "name": "A2A",
+    "repo": "a2aproject/A2A",
+    "description": "Agent2Agent open protocol by Google enabling communication and interoperability between opaque agent systems.",
+    "category": "communication",
+    "maintainer": "a2aproject",
+    "tags": [
+      "a2a",
+      "a2a-mcp",
+      "a2a-protocol"
+    ],
+    "stars": 26979
+  },
+  {
+    "name": "deepagents",
+    "repo": "langchain-ai/deepagents",
+    "description": "Agent harness built with LangChain and LangGraph with planning, filesystem backend, and multi-agent collaboration.",
+    "category": "task-decomposition",
+    "maintainer": "langchain-ai",
+    "tags": [
+      "ai",
+      "deepagents",
+      "langchain"
+    ],
+    "stars": 32025
+  },
+  {
+    "name": "eliza",
+    "repo": "elizaOS/eliza",
+    "description": "Autonomous agent framework for building and deploying multi-agent swarms with personality-driven interactions.",
+    "category": "frameworks",
+    "maintainer": "elizaOS",
+    "tags": [
+      "agent",
+      "agentic",
+      "ai"
+    ],
+    "stars": 19989
+  },
+  {
+    "name": "trigger.dev",
+    "repo": "triggerdotdev/trigger.dev",
+    "description": "Build and deploy fully managed AI agents and multi-agent workflows with durable execution.",
+    "category": "orchestration",
+    "maintainer": "triggerdotdev",
+    "tags": [
+      "ai",
+      "ai-agent-framework",
+      "ai-agents"
+    ],
+    "stars": 16958
+  },
+  {
+    "name": "mcp-use",
+    "repo": "mcp-use/mcp-use",
+    "description": "Fullstack MCP framework to develop MCP applications for ChatGPT, Claude, and AI agents.",
+    "category": "communication",
+    "maintainer": "mcp-use",
+    "tags": [
+      "agentic-framework",
+      "ai",
+      "apps-sdk"
+    ],
+    "stars": 11078
+  },
+  {
+    "name": "astron-agent",
+    "repo": "iflytek/astron-agent",
+    "description": "Enterprise-grade, commercial-friendly agentic workflow platform by iFlytek for building next-generation SuperAgents.",
+    "category": "orchestration",
+    "maintainer": "iflytek",
+    "tags": [
+      "agent",
+      "agentic-workflow",
+      "ai"
+    ],
+    "stars": 8954
+  },
+  {
+    "name": "agent-orchestrator",
+    "repo": "OrchestratorInc/agent-orchestrator",
+    "description": "Agentic orchestrator for parallel coding agents with task planning, agent spawning, and autonomous handoffs.",
+    "category": "task-decomposition",
+    "maintainer": "OrchestratorInc",
+    "tags": [
+      "agent-fleet",
+      "agent-swarm",
+      "claude-code"
+    ],
+    "stars": 15894
+  },
+  {
+    "name": "ROMA",
+    "repo": "sentient-agi/ROMA",
+    "description": "Recursive Open Meta-Agent framework to build high-performance multi-agent applications with composable architecture.",
+    "category": "frameworks",
+    "maintainer": "sentient-agi",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "composable"
+    ],
+    "stars": 5198
+  },
+  {
+    "name": "LazyLLM",
+    "repo": "LazyAGI/LazyLLM",
+    "description": "Easiest and laziest way for building multi-agent LLM applications with minimal boilerplate.",
+    "category": "frameworks",
+    "maintainer": "LazyAGI",
+    "tags": [
+      "agents",
+      "ai-agent",
+      "data"
+    ],
+    "stars": 3895
+  },
+  {
+    "name": "DeepResearchAgent",
+    "repo": "SkyworkAI/DeepResearchAgent",
+    "description": "Hierarchical multi-agent system for deep research tasks with adaptive planning and tool integration.",
+    "category": "frameworks",
+    "maintainer": "SkyworkAI",
+    "tags": [
+      "gaia",
+      "general-purpose",
+      "multiagent-systems"
+    ],
+    "stars": 3570
+  },
+  {
+    "name": "fastmcp",
+    "repo": "punkpeye/fastmcp",
+    "description": "TypeScript framework for building MCP servers with minimal setup.",
+    "category": "communication",
+    "maintainer": "punkpeye",
+    "tags": [
+      "mcp",
+      "sse"
+    ],
+    "stars": 3294
+  },
+  {
+    "name": "BotSharp",
+    "repo": "SciSharp/BotSharp",
+    "description": "AI multi-agent framework in .NET for building enterprise conversational agent systems.",
+    "category": "frameworks",
+    "maintainer": "SciSharp",
+    "tags": [
+      "ai-agent",
+      "chatbot",
+      "multi-agent"
+    ],
+    "stars": 3124
+  },
+  {
+    "name": "openai-agents-js",
+    "repo": "openai/openai-agents-js",
+    "description": "Lightweight JavaScript framework for multi-agent workflows and voice agents by OpenAI.",
+    "category": "frameworks",
+    "maintainer": "openai",
+    "tags": [
+      "agents",
+      "openai",
+      "openai-api"
+    ],
+    "stars": 4109
+  },
+  {
+    "name": "AgentNetworkProtocol",
+    "repo": "agent-network-protocol/AgentNetworkProtocol",
+    "description": "Open source protocol for agent communication with discovery, routing, and cross-network interoperability.",
+    "category": "communication",
+    "maintainer": "agent-network-protocol",
+    "tags": [
+      "agent",
+      "communication",
+      "protocol"
+    ],
+    "stars": 1501
+  },
+  {
+    "name": "Conductor",
+    "repo": "conductor-oss/conductor",
+    "description": "Event-driven agentic workflow engine providing durable, highly resilient orchestration for applications and AI agent pipelines.",
+    "category": "orchestration",
+    "maintainer": "conductor-oss",
+    "tags": [
+      "distributed-systems",
+      "durable-execution",
+      "grpc"
+    ],
+    "stars": 32588
+  },
+  {
+    "name": "Hatchet",
+    "repo": "hatchet-dev/hatchet",
+    "description": "Orchestration engine for background tasks, AI agents, and durable workflows. Queues, scheduling, and durable execution for agent pipelines.",
+    "category": "orchestration",
+    "maintainer": "hatchet-dev",
+    "tags": [
+      "concurrency",
+      "dag",
+      "distributed"
+    ],
+    "stars": 8467
+  },
+  {
+    "name": "stagewise",
+    "repo": "stagewise-io/stagewise",
+    "description": "Open-source agentic IDE. Create and orchestrate multiple coding agents, preview apps, and run git workflows across model providers.",
+    "category": "swarm-coding",
+    "maintainer": "stagewise-io",
+    "tags": [
+      "agent",
+      "agent-orchestration",
+      "ide"
+    ],
+    "stars": 6838
+  },
+  {
+    "name": "trpc-agent-go",
+    "repo": "trpc-group/trpc-agent-go",
+    "description": "Go framework for production multi-agent systems with graph workflows, tools, memory, and built-in A2A and MCP support.",
+    "category": "frameworks",
+    "maintainer": "trpc-group",
+    "tags": [
+      "a2a",
+      "a2a-protocol",
+      "ag-ui"
+    ],
+    "stars": 1970
+  },
+  {
+    "name": "arcade-mcp",
+    "repo": "ArcadeAI/arcade-mcp",
+    "description": "MCP server framework and tool-development library for building custom agent capabilities and authenticated tool calls.",
+    "category": "communication",
+    "maintainer": "ArcadeAI",
+    "tags": [
+      "ai",
+      "arcade",
+      "arcade-ai"
+    ],
+    "stars": 1120
+  },
+  {
+    "name": "SWE-ReX",
+    "repo": "SWE-agent/SWE-ReX",
+    "description": "Sandboxed, massively-parallel code execution runtime for AI agents. Runs many agents locally or in the cloud; powers SWE-agent.",
+    "category": "swarm-coding",
+    "maintainer": "SWE-agent",
+    "tags": [
+      "agent",
+      "agents",
+      "ai"
+    ],
+    "stars": 678
+  },
+  {
+    "name": "A2A x402",
+    "repo": "google-agentic-commerce/a2a-x402",
+    "description": "A2A protocol extension adding x402 on-chain payments, letting agents monetize services over Agent-to-Agent calls.",
+    "category": "communication",
+    "maintainer": "google-agentic-commerce",
+    "tags": [
+      "a2a",
+      "payments",
+      "protocol"
+    ],
+    "stars": 575
+  },
+  {
+    "name": "fractal",
+    "repo": "plasma-ai/fractal",
+    "description": "Hierarchical coding-agent orchestrator with recursive delegation, per-node Git worktrees, configurable limits, persistent state, and a live terminal UI.",
+    "category": "swarm-coding",
+    "maintainer": "plasma-ai",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 805
+  },
+  {
+    "name": "Ordewell",
+    "repo": "ordewell/ordewell",
+    "description": "Terminal CLI and TUI that turns one goal into an ordered, editable plan of coding agent tasks, each task running its own session with the runner, model and mode you pick for it, and a task counts as done only when its completion marker appears in that runner's output.",
+    "category": "swarm-coding",
+    "maintainer": "ordewell",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 228
+  },
+  {
+    "name": "LightAgent",
+    "repo": "wanxingai/LightAgent",
+    "description": "Python multi-agent framework with role-based routing, checkpointed workflows, and persistent dynamic DAGs with concurrent workers, restart recovery, and verification-gated artifacts.",
+    "category": "orchestration",
+    "maintainer": "wanxingai",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "lightweight"
+    ],
+    "stars": 1259
+  },
+  {
+    "name": "LoopTroop",
+    "repo": "looptroop-ai/LoopTroop",
+    "description": "Local coding-agent orchestrator with multi-model consensus planning councils, isolated Git worktrees, bounded retry loops, and human approval gates.",
+    "category": "swarm-coding",
+    "maintainer": "looptroop-ai",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 187
+  },
+  {
+    "name": "Agent Swarm",
+    "repo": "desplega-ai/agent-swarm",
+    "description": "Multi-agent orchestration over MCP, with a lead agent delegating tasks to Docker-isolated workers running Claude Code, Codex, and other harnesses.",
+    "category": "orchestration",
+    "maintainer": "desplega-ai",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "mcp"
+    ],
+    "stars": 1221
+  },
+  {
+    "name": "Cotal",
+    "repo": "Cotal-AI/Cotal",
+    "description": "Open pub/sub standard over NATS JetStream for agent coordination. Mixed coding agents share a space with presence, channels, durable direct messages, and role-addressed anycast where one free agent claims the work.",
+    "category": "communication",
+    "maintainer": "Cotal-AI",
+    "tags": [
+      "multi-agent",
+      "mcp",
+      "nats"
+    ],
+    "stars": 433
+  },
+  {
+    "name": "Crewly",
+    "repo": "stevehuang0115/crewly",
+    "description": "Open-source platform that runs teams of Claude Code, Codex and Gemini CLI agents with defined roles, task delegation, shared memory and a live web dashboard.",
+    "category": "role-teams",
+    "maintainer": "stevehuang0115",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 96
+  },
+  {
+    "name": "Project Room",
+    "repo": "Uuriko/project-room",
+    "description": "Open-source persistent rooms where people and AI agents coordinate as named members: task claims, shared journal, MCP + A2A discovery.",
+    "category": "communication",
+    "maintainer": "Uuriko",
+    "tags": [
+      "multi-agent",
+      "mcp",
+      "collaborative"
+    ],
+    "stars": 2
+  },
+  {
+    "name": "YYLO",
+    "repo": "yylo-dev/yylo",
+    "description": "Command-line orchestrator for coding agents with dedicated per-task branches and worktrees, receipt-backed repository changes, and independently run external review and test workflows.",
+    "category": "swarm-coding",
+    "maintainer": "yylo-dev",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "git-worktree"
+    ],
+    "stars": 69
+  },
+  {
+    "name": "Orkas",
+    "repo": "Orkas-AI/Orkas",
+    "description": "Local-first desktop app where a Commander coordinates specialist AI agents in parallel or sequence, including local sessions for external coding-agent CLIs.",
+    "category": "orchestration",
+    "maintainer": "Orkas-AI",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "local-first"
+    ],
+    "stars": 6626
+  },
+  {
+    "name": "Sno Station",
+    "repo": "sno-ai/sno-station",
+    "description": "Local runtime that puts the Codex, Claude Code, Cursor, Hermes Agent and OpenClaw sessions you already run on one squad: when one agent hits its usage limit mid-task another picks the task up, and a review always goes to a different agent than the author.",
+    "category": "swarm-coding",
+    "maintainer": "sno-ai",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 1033
+  },
+  {
+    "name": "Concord",
+    "repo": "Get-Concord-AI/concord-mcp",
+    "description": "Local-first MCP server for coding-agent communication with shared presence, file claims, task handoffs, and review packets.",
+    "category": "communication",
+    "maintainer": "Get-Concord-AI",
+    "tags": [
+      "mcp",
+      "multi-agent",
+      "collaborative"
+    ],
+    "stars": 2214
+  },
+  {
+    "name": "Friday",
+    "repo": "splashxmoon/friday-code",
+    "description": "Open-source desktop app and CLI that coordinates local coding agents across shared task boards, per-lane Git worktrees, file-collision tracking, inter-agent MCP messaging, and usage-limit handoffs.",
+    "category": "swarm-coding",
+    "maintainer": "splashxmoon",
+    "tags": [
+      "multi-agent",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 166
+  },
+  {
+    "name": "DeepCode",
+    "repo": "HKUDS/DeepCode",
+    "description": "Open agentic coding framework featuring loop engineering and multi-agent orchestration for software development.",
+    "category": "swarm-coding",
+    "maintainer": "HKUDS",
+    "tags": [
+      "agentic-coding",
+      "multi-agent",
+      "orchestration"
+    ],
+    "stars": 16929
+  },
+  {
+    "name": "PaperOrchestra",
+    "repo": "google-research/paper-orchestra",
+    "description": "Multi-agent framework from Google Research for automated AI research paper drafting and orchestration.",
+    "category": "frameworks",
+    "maintainer": "google-research",
+    "tags": [
+      "multi-agent",
+      "research",
+      "orchestration"
+    ],
+    "stars": 7724
+  },
+  {
+    "name": "LoopForge",
+    "repo": "Tencent/LoopForge",
+    "description": "Self-hosted workflow orchestrator for multi-agent coding delivery across Claude Code, Codex, and CodeBuddy.",
+    "category": "orchestration",
+    "maintainer": "Tencent",
+    "tags": [
+      "workflow",
+      "orchestration",
+      "coding-agents"
+    ],
+    "stars": 6715
+  },
+  {
+    "name": "Solace Agent Mesh",
+    "repo": "SolaceProducts/solace-agent-mesh",
+    "description": "Event-driven open-source agent mesh framework for building, orchestrating, and deploying multi-agent systems.",
+    "category": "frameworks",
+    "maintainer": "SolaceProducts",
+    "tags": [
+      "agent-mesh",
+      "event-driven",
+      "multi-agent"
+    ],
+    "stars": 4917
+  },
+  {
+    "name": "Aixle Flow",
+    "repo": "AixleHQ/flow",
+    "description": "Self-hosted Kanban board where moving a card into a column starts a Temporal workflow of coding-agent steps (Claude Code, Codex, Gemini CLI, Cursor CLI and others), each in its own container, with parallel steps, retries, human approval gates and CI gates.",
+    "category": "swarm-coding",
+    "maintainer": "AixleHQ",
+    "tags": [
+      "agent-orchestration",
+      "durable-execution",
+      "kanban"
+    ],
+    "stars": 51
+  },
+  {
+    "name": "kwant",
+    "repo": "alexsergivan/kwant",
+    "description": "Self-hosted team of AI bots in one Rust binary with SQLite. Bots hand work to each other with @mentions, run scheduled and webhook routines, and wait for approval before risky steps.",
+    "category": "role-teams",
+    "maintainer": "alexsergivan",
+    "tags": [
+      "role-teams",
+      "handoffs",
+      "self-hosted"
+    ],
+    "stars": 718
+  },
+  {
+    "name": "nib",
+    "repo": "getnib/nib",
+    "description": "Single-file Rust multi-agent kernel with detached nib run -d workers, lock-free atomic inbox messaging, and self-editable .nib/bin/ swarm hooks.",
+    "category": "swarm-coding",
+    "maintainer": "getnib",
+    "tags": [
+      "rust",
+      "multi-agent",
+      "orchestration"
+    ],
+    "stars": 1
+  },
+  {
+    "name": "ProPR",
+    "repo": "integry/propr",
+    "description": "Self-hosted GitHub orchestration for parallel coding agents with an isolated Docker container and Git worktree per task and an automated review-and-fix loop.",
+    "category": "swarm-coding",
+    "maintainer": "integry",
+    "tags": [
+      "coding-agents",
+      "orchestration",
+      "open-source"
+    ],
+    "stars": 58
+  },
+  {
+    "name": "Agent Barn",
+    "repo": "aai-labs/agent-barn",
+    "description": "Open-source Kubernetes control plane for running and auditing AI agents across Slack, Teams, Discord, GitHub, and Jira with recorded conversations, tool calls, and costs.",
+    "category": "orchestration",
+    "maintainer": "aai-labs",
+    "tags": [
+      "orchestration",
+      "kubernetes",
+      "open-source"
+    ],
+    "stars": 120
+  }
+]
